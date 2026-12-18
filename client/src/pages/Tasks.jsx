@@ -132,7 +132,7 @@ function Tasks() {
             <Sidebar />
 
             <main className="main-content">
-                <header className="page-header">
+                <header className="page-header tasks-page-header">
                     <div>
                         <h1>My Tasks</h1>
                         <p>Organize your work and keep track of deadlines.</p>
