@@ -406,11 +406,6 @@ To run the project locally, follow the installation and running
 instructions in this README.
 
 ------------------------------------------------------------------------
-## Demo Login Credentials
-
-- **Email:** saicharan.test@example.com
-- **Password:** TestPass123
-
 
 ## Author
 
