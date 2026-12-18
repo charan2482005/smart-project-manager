@@ -411,8 +411,7 @@ instructions in this README.
 - **Email:** saicharan.test@example.com
 - **Password:** TestPass123
 
-These credentials are provided for assessment purposes.
 
 ## Author
 
-**Sai Charan**
+**Guntreddi Sai Charan**
