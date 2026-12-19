@@ -5,8 +5,6 @@ A full-stack project and task management application built with the
 manage related tasks, track priorities and deadlines, and monitor
 workspace progress from a single dashboard.
 
-**Repository:** <https://github.com/charan2482005/smart-project-manager>
-
 ------------------------------------------------------------------------
 
 ## 1. Features and Functionality
@@ -228,9 +226,6 @@ npm run build
 
 The following screenshots show the main application pages.
 
-> Add the screenshots to the repository under `docs/screenshots/` using
-> the filenames shown below. The image links will display once those
-> files have been committed.
 
 ### Dashboard
 
@@ -252,12 +247,6 @@ priority, due dates, and project management actions.
 
 The Tasks page displays task details, linked projects, priority, status
 controls, due dates, and search/filter controls.
-
-### Demonstration
-
-A separate hosted demonstration link is not currently provided. The
-application can be run locally by following the setup instructions
-above.
 
 ------------------------------------------------------------------------
 
